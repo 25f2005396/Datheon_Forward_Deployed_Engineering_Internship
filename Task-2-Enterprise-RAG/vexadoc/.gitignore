@@ -1,0 +1,49 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Environment - NEVER commit real keys
+.env
+.env.local
+.env.*.local
+ui/.env*.local
+
+# Keep this committed - it has no secrets
+!.env.example
+
+# Local data
+data/raw_docs/
+data/processed/
+
+# ChromaDB (generated files)
+data/chroma_db/
+*.sqlite3
+*.bin
+
+# Next.js
+ui/.next/
+ui/out/
+
+# Node modules
+node_modules/
+ui/node_modules/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker
+docker/postgres_data/
